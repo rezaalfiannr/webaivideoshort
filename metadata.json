@@ -1,0 +1,6 @@
+{
+  "name": "ClipKilat AI",
+  "description": "Editor video pintar untuk memotong video panjang menjadi short vertikal 9:16 dan mengedit subtitle secara mandiri.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
